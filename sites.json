@@ -1,0 +1,29 @@
+{
+  "repositorios": [
+    {
+      "nome": "Plataforma Cívis (IBICT)",
+      "link": "https://civis.ibict.br/pt-br/",
+      "imagem":"https://civis.ibict.br/static/site/img/logos/civis.svg"
+    },
+    {
+      "nome": "Rede Brasileira de Ciência Cidadã",
+      "link": "https://www.rbcc.ong.br/",
+      "imagem":"https://www.cienciaaberta.net/wp-content/uploads/2021/07/rbcc.jpg"
+    },
+    {
+      "nome": "eCavesBrasil",
+      "link": "https://www.ecavesbrasil.com.br/",
+      "imagem":"https://www.ecavesbrasil.com.br/plasmic/copy_of_e_caves_website/images/image3.png"
+    },
+    {
+      "nome": "Brydesdobrasil",
+      "link": "https://www.brydesdobrasil.com.br/",
+      "imagem":"https://brydesdobrasil.com.br/application/views/imagens/layout/img-logo_brydesdobrasil.png"
+    },
+    {
+      "nome": "press.exoss",
+      "link": "https://press.exoss.org/projetos-2/citizen-science/",
+      "imagem":"https://press.exoss.org/wp-content/uploads/2018/03/cropped-exoss-citizen-science-monitoramento-meteoros-1.jpg"
+    }
+  ]
+}

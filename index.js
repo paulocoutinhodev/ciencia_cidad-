@@ -50,3 +50,42 @@ async function mostrarRepositorio(fonte) {
     }
 
 }
+
+async function mostrarSites() {
+
+    try {
+
+        const resposta = await fetch("sites.json");
+        const dados = await resposta.json();
+
+        const container = document.getElementById("lista-sites");
+
+        container.innerHTML = "";
+
+        dados.repositorios.forEach(site => {
+
+            container.innerHTML += `
+                <div class="site-card">
+
+                    <a href="${site.link}" target="_blank">
+
+                        <img src="${site.imagem}" alt="${site.nome}">
+
+                        <span>${site.nome}</span>
+
+                    </a>
+
+                </div>
+            `;
+        });
+
+    } catch (erro) {
+
+        console.error(erro);
+
+        document.getElementById("lista-sites")
+            .innerHTML =
+            "<p>Erro ao carregar os sites.</p>";
+    }
+}
+mostrarSites();
