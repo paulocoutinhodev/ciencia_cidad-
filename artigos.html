@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portal Ciência Cidadã</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+<header>
+    <div class="container">
+        <h1>Portal Ciência Cidadã</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="artigos.html">Artigos</a></li>
+                <li><a href="sites.html">Sites</a></li>
+                <li><a href="software.html">Softwares</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<main class="container">
+
+    <h1>Artigos Científicos</h1>
+
+    <div class="repositorios">
+
+        <button onclick="mostrarRepositorio('Scielo')">
+            SCIELO
+        </button>
+
+        <button onclick="mostrarRepositorio('CAPES')">
+            CAPES
+        </button>
+
+        <button onclick="mostrarRepositorio('BDTD')">
+            BDTD
+        </button>
+
+        <button onclick="mostrarRepositorio('ARCA')">
+            ARCA
+        </button>
+
+    </div>
+
+    <div id="lista-artigos"></div>
+
+</main>
+
+<footer>
+    <div class="container">
+        <p>Portal Ciência Cidadã © 2026</p>
+        <p>Repositório de artigos, sites e softwares voltados à Ciência Cidadã.</p>
+    </div>
+</footer>
+
+<script src="index.js"></script>
+
+</body>
+</html>
