@@ -1,0 +1,28 @@
+{
+  "apps_softwares": [
+    {
+      "categoria": "Aplicativo",
+      "nome": "iNaturalist",
+      "link": "https://www.inaturalist.org",
+      "logo": "https://northinlet.sc.edu/wp-content/uploads/2023/12/iNaturalista.jpg"
+    },
+    {
+      "categoria": "Aplicativo",
+      "nome": "GLOBE Observer",
+      "link": "https://observer.globe.gov/about/get-the-app",
+      "logo": "https://play-lh.googleusercontent.com/jwDaBgZ6AGvfAxaJQJRdLBj0Tf60b2ZC5TCufUM3uio8lKG7DFgRihoq6INEAkECu9V8TiJtKOft0vV0rJwhLh8"
+    },
+    {
+      "categoria": "Software",
+      "nome": "CyberTracker",
+      "link": "https://civis.ibict.br/resource/106",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmcz6r1B4fe0PeZH-LuW8zaD_cuyjTSGWRVQ&s"
+    },
+    {
+      "categoria": "Software",
+      "nome": "eBird",
+      "link": "https://ebird.org",
+      "logo": "https://play-lh.googleusercontent.com/lx-B-HCaom0zEEvVTui430IoSwFutcDzaXdNlHABBtSrUxZlItO71vwCcCYi5udoVn_C-r8Dkgq7v_sLO4CwTQ"
+    }
+  ]
+}
